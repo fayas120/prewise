@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Search Engine Optimization (SEO) -->
+  <title>Aura Luxury Villas | Private Handcrafted Sanctuaries</title>
+  <meta name="description" content="Discover Aura Luxury Villas - an exclusive collection of private, handcrafted luxury villas in the Amalfi Coast, New Zealand, Fiji, Bali, and Saint-Tropez. Book your bespoke sanctuary today.">
+  <meta name="robots" content="index, follow">
+  
+  <!-- OG / Social Share Media -->
+  <meta property="og:title" content="Aura Luxury Villas | Private Handcrafted Sanctuaries">
+  <meta property="og:description" content="Discover Aura Luxury Villas - an exclusive collection of private, handcrafted luxury villas in the Amalfi Coast, New Zealand, Fiji, Bali, and Saint-Tropez.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:type" content="website">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+      AURA<span>VILLAS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a class="nav-link active" href="#" data-target="hero">Home</a></li>
+      <li><a class="nav-link" href="#collections" data-target="collections">Collections</a></li>
+      <li><a class="nav-link" href="#experience" data-target="experience">Experience</a></li>
+    </ul>
+    <button class="btn-nav" onclick="document.getElementById('collections').scrollIntoView({behavior: 'smooth'})">
+      Book Stay
+    </button>
+  </nav>
+
+  <!-- Hero Section with Background Video -->
+  <header class="hero" id="hero">
+    <video autoplay muted loop playsinline class="hero-video" id="heroVideoSource">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-luxury-swimming-pool-4045-large.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <span class="hero-subtitle">Bespoke Travel</span>
+      <h1 class="hero-title" id="heroTitle" data-field="siteName">AURA LUXURY VILLAS</h1>
+      <p class="hero-tagline" id="heroTagline" data-field="siteTagline">Handcrafted sanctuaries in the world's most breathtaking destinations.</p>
+      
+      <div class="hero-buttons">
+        <button class="btn-primary" onclick="document.getElementById('collections').scrollIntoView({behavior: 'smooth'})">
+          Explore Collections
+        </button>
+        <button class="btn-secondary" onclick="document.getElementById('experience').scrollIntoView({behavior: 'smooth'})">
+          Our Philosophy
+        </button>
+      </div>
+    </div>
+    
+    <!-- Hero Floating Stats -->
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number">05</span>
+        <span class="stat-label">Destinations</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Private</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Butler Service</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Villa Collections Grid Section -->
+  <section class="section" id="collections">
+    <div class="section-header reveal">
+      <span class="section-subtitle">Exclusive Portfolio</span>
+      <h2 class="section-title">The Villa Collections</h2>
+    </div>
+    
+    <!-- Location Filter Bar -->
+    <div class="filter-bar reveal" id="filterBar">
+      <!-- Generated dynamically in app.js -->
+    </div>
+    
+    <!-- Villa Cards Grid -->
+    <div class="villas-grid reveal" id="villasGrid">
+      <!-- Generated dynamically in app.js -->
+    </div>
+  </section>
+
+  <!-- Immersive Experience Banner -->
+  <section class="experience-banner" id="experience">
+    <div class="banner-content reveal">
+      <span class="section-subtitle" style="margin-bottom: 1rem; display: block;">Tailored Hospitality</span>
+      <h2 class="banner-title font-luxury">Beyond Accommodation</h2>
+      <p class="banner-desc">
+        A private villa offers the ultimate luxury of space, security, and fully personalized hospitality. From private flight charters and helicopter transfers to bespoke culinary journeys prepared by Michelin-starred chefs, every element of your stay is curated down to the finest detail.
+      </p>
+      <button class="btn-primary" onclick="alert('Inquiry service placeholder: Aura Luxury Concierge is ready to design your journey.')">
+        Connect With Concierge
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <div class="footer-logo">AURA<span>VILLAS</span></div>
+        <p class="footer-desc">Curators of the world's most spectacular private estates. Experience unparalleled luxury and bespoke hospitality in secluded paradises.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Destinations</h3>
+        <ul class="footer-links">
+          <li><a href="#collections">Amalfi Coast, Italy</a></li>
+          <li><a href="#collections">Queenstown, New Zealand</a></li>
+          <li><a href="#collections">Yasawa Islands, Fiji</a></li>
+          <li><a href="#collections">Ubud, Bali</a></li>
+          <li><a href="#collections">Saint-Tropez, France</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col-title">Inquiries</h3>
+        <p class="footer-desc" style="margin-bottom: 1rem;">Have questions about bookings or private requests?</p>
+        <p class="footer-desc"><strong>Email:</strong> reserve@auravillas.com</p>
+        <p class="footer-desc"><strong>Phone:</strong> +1 (800) 555-AURA</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom-bar">
+      <div>&copy; 2026 Aura Luxury Villas. All Rights Reserved.</div>
+      <div>
+        <span class="admin-login-link" id="adminLoginTrigger">Admin Portal</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Immersive Detail Modal (Dynamic Contents) -->
+  <div class="modal-overlay" id="villaModal">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close details">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      
+      <!-- Modal Visual Pane (Left) -->
+      <div class="modal-left">
+        <div class="modal-gallery-main">
+          <img src="" alt="Villa Detail" class="modal-gallery-img" id="modalMainImg">
+        </div>
+        <div class="modal-gallery-thumbs" id="modalThumbsContainer">
+          <!-- Thumbnail items injected dynamically -->
+        </div>
+      </div>
+      
+      <!-- Modal Text & Booking Pane (Right) -->
+      <div class="modal-right">
+        <span class="modal-location" id="modalLocation">Location</span>
+        <h2 class="modal-title font-luxury" id="modalTitle">Villa Title</h2>
+        <span class="modal-price" id="modalPrice">$0 / night</span>
+        
+        <p class="modal-desc" id="modalDesc">Detailed description goes here...</p>
+        
+        <!-- Specs Row -->
+        <div class="modal-specs-block">
+          <div>
+            <span class="modal-spec-num" id="modalSpecGuests">0</span>
+            <span class="modal-spec-lbl">Guests</span>
+          </div>
+          <div>
+            <span class="modal-spec-num" id="modalSpecBedrooms">0</span>
+            <span class="modal-spec-lbl">Bedrooms</span>
+          </div>
+          <div>
+            <span class="modal-spec-num" id="modalSpecBathrooms">0</span>
+            <span class="modal-spec-lbl">Bathrooms</span>
+          </div>
+        </div>
+        
+        <!-- Amenities checklist -->
+        <div class="modal-amenities-section">
+          <h3 class="modal-amenities-title">Amenities & Highlights</h3>
+          <div class="modal-amenities-grid" id="modalAmenitiesContainer">
+            <!-- Amenities checklist items injected dynamically -->
+          </div>
+        </div>
+        
+        <!-- Booking Inquiry Form -->
+        <div class="booking-box">
+          <h3 class="booking-title font-luxury">Request Booking</h3>
+          <form class="booking-form" id="bookingForm" onsubmit="event.preventDefault(); alert('Booking request sent successfully! Our villa representative will contact you within 12 hours.');">
+            <div class="form-group">
+              <label for="bookName">Full Name</label>
+              <input type="text" id="bookName" class="form-input" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" class="form-input" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="bookDates">Preferred Dates</label>
+              <input type="text" id="bookDates" class="form-input" placeholder="e.g. July 10 - July 17" required>
+            </div>
+            <button type="submit" class="btn-book-submit">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div class="modal-overlay" id="adminLoginModal">
+    <div class="modal-container admin-modal">
+      <button class="modal-close-btn" id="adminLoginCloseBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="admin-modal-body">
+        <h2 class="admin-modal-title font-luxury">Admin Credentials</h2>
+        <form class="booking-form" id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminUsername">Username</label>
+            <input type="text" id="adminUsername" class="form-input" required>
+          </div>
+          <div class="form-group" style="margin-bottom: 1.5rem;">
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" class="form-input" required>
+          </div>
+          <button type="submit" class="btn-book-submit">Sign In</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin "Add Villa" Modal -->
+  <div class="modal-overlay" id="adminAddVillaModal">
+    <div class="modal-container admin-modal">
+      <button class="modal-close-btn" id="adminAddVillaCloseBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="admin-modal-body">
+        <h2 class="admin-modal-title font-luxury">Add Exclusive Property</h2>
+        <form class="booking-form" id="adminAddVillaForm">
+          <div class="admin-form-grid">
+            <div class="form-group">
+              <label for="addVillaTitle">Villa Name</label>
+              <input type="text" id="addVillaTitle" class="form-input" placeholder="e.g. Villa Vista" required>
+            </div>
+            <div class="form-group">
+              <label for="addVillaLocation">Location</label>
+              <input type="text" id="addVillaLocation" class="form-input" placeholder="e.g. Amalfi, Italy" required>
+            </div>
+            <div class="form-group">
+              <label for="addVillaRegion">Region/Country (for filtering)</label>
+              <input type="text" id="addVillaRegion" class="form-input" placeholder="e.g. Italy" required>
+            </div>
+            <div class="form-group">
+              <label for="addVillaPrice">Price Per Night</label>
+              <input type="text" id="addVillaPrice" class="form-input" placeholder="e.g. $4,000" required>
+            </div>
+            <div class="form-group admin-form-span-2">
+              <label for="addVillaHeroImg">Hero Image URL</label>
+              <input type="url" id="addVillaHeroImg" class="form-input" placeholder="https://images.unsplash.com/photo-..." required>
+            </div>
+            <div class="form-group">
+              <label for="addVillaBedrooms">Bedrooms</label>
+              <input type="number" id="addVillaBedrooms" class="form-input" min="1" required>
+            </div>
+            <div class="form-group">
+              <label for="addVillaBathrooms">Bathrooms</label>
+              <input type="number" id="addVillaBathrooms" class="form-input" min="1" required>
+            </div>
+            <div class="form-group">
+              <label for="addVillaGuests">Max Guests</label>
+              <input type="number" id="addVillaGuests" class="form-input" min="1" required>
+            </div>
+            <div class="form-group admin-form-span-2">
+              <label for="addVillaDesc">Villa Description</label>
+              <textarea id="addVillaDesc" class="form-input" rows="4" style="resize:none;" placeholder="Describe the atmosphere, location, services..." required></textarea>
+            </div>
+            <div class="form-group admin-form-span-2">
+              <label for="addVillaAmenities">Amenities & Highlights (comma separated)</label>
+              <input type="text" id="addVillaAmenities" class="form-input" placeholder="e.g. Infinity Pool, Private Chef, Heli-pad">
+            </div>
+          </div>
+          <button type="submit" class="btn-book-submit">Publish Property</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Edit Prompt Overlay -->
+  <div class="img-edit-dialog" id="imgEditDialog">
+    <h4 class="font-luxury" style="font-size: 0.85rem; margin-bottom: 0.8rem;">Update Image Link</h4>
+    <div class="form-group" style="margin-bottom: 1rem;">
+      <input type="url" id="imgEditInput" class="form-input" placeholder="Paste image url here...">
+    </div>
+    <div class="img-edit-dialog-actions">
+      <button class="btn-admin btn-admin-secondary" id="imgEditCancelBtn">Cancel</button>
+      <button class="btn-admin btn-admin-save" id="imgEditSaveBtn">Apply</button>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notifications -->
+  <div class="toast" id="adminToast">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+    <span id="toastMsg">Action completed successfully.</span>
+  </div>
+
+  <!-- Floating Admin Control Dashboard (Shows only when logged in) -->
+  <div class="admin-bar" id="adminControlBar">
+    <div class="admin-bar-title">ADMINISTRATOR</div>
+    <div class="admin-bar-actions">
+      <button class="btn-admin btn-admin-save" id="adminSaveBtn">Save Changes</button>
+      <button class="btn-admin btn-admin-secondary" id="adminAddBtn">Add Property</button>
+      <button class="btn-admin btn-admin-secondary" id="adminExportBtn">Download Config</button>
+      <button class="btn-admin btn-admin-reset" id="adminResetBtn">Reset Data</button>
+      <button class="btn-admin btn-admin-secondary" id="adminLogoutBtn" style="margin-left: 0.8rem;">Logout</button>
+    </div>
+  </div>
+
+  <!-- Load Seed Data, App Controller and Admin CMS logic -->
+  <script src="villas-data.js"></script>
+  <script src="app.js"></script>
+  <script src="admin.js"></script>
+
+</body>
+</html>
